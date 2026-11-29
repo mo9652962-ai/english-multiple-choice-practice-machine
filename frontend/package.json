@@ -38,7 +38,7 @@
     "xsai-transformers": "^0.1.0"
   },
   "devDependencies": {
-    "@types/sql.js": "^1.16.0",
+    "@types/sql.js": "^1.16.1",
     "@vitejs/plugin-legacy": "^8.2.4",
     "@vitejs/plugin-vue": "^6.0.11",
     "terser": "^5.51.2",
