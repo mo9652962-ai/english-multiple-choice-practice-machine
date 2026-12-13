@@ -23,7 +23,7 @@
     "@capacitor/app": "^8.1.2",
     "@capacitor/cli": "^8.6.3",
     "@capacitor/core": "^8.6.3",
-    "@capacitor/filesystem": "^8.1.5",
+    "@capacitor/filesystem": "^9.0.0",
     "@formkit/auto-animate": "^0.11.0",
     "@huggingface/transformers": "^4.2.0",
     "@types/three": "^0.187.0",
